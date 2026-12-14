@@ -1,0 +1,41 @@
+95
+[
+  {
+    id: 90,
+    day: ISODate('2026-01-28T00:00:00.000Z'),
+    item: {
+      sku: 'tee'
+    }
+  },
+  {
+    id: 89,
+    day: ISODate('2026-01-27T00:00:00.000Z'),
+    item: {
+      sku: 'hoodie'
+    }
+  },
+  {
+    id: 88,
+    day: ISODate('2026-01-26T00:00:00.000Z'),
+    item: {
+      sku: 'tee'
+    }
+  }
+]
+[
+  {
+    _id: 'Delhi',
+    orders: 31,
+    INR: 75200
+  },
+  {
+    _id: 'Mumbai',
+    orders: 32,
+    INR: 75200
+  },
+  {
+    _id: 'Pune',
+    orders: 32,
+    INR: 74400
+  }
+]

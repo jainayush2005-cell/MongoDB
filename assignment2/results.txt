@@ -1,0 +1,45 @@
+599
+[
+  {
+    bookings: 200,
+    missed: 49,
+    area: 'West',
+    pct: 24.5
+  },
+  {
+    bookings: 199,
+    missed: 34,
+    area: 'Central',
+    pct: 17.09
+  },
+  {
+    bookings: 200,
+    missed: 24,
+    area: 'East',
+    pct: 12
+  }
+]
+[
+  {
+    _id: 'PM',
+    seen: 246,
+    minutes: 6590
+  },
+  {
+    _id: 'AM',
+    seen: 246,
+    minutes: 5680
+  }
+]
+[
+  {
+    _id: 'missed',
+    records: 107,
+    minutes: 2700
+  },
+  {
+    _id: 'seen',
+    records: 492,
+    minutes: 12270
+  }
+]

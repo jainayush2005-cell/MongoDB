@@ -1,0 +1,1311 @@
+[
+  {
+    "id": 1,
+    "ref": 1,
+    "day": "2026-01-01T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 2,
+    "ref": 2,
+    "day": "2026-01-02T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 4,
+    "ref": 1,
+    "day": "2026-01-04T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 5,
+    "ref": 2,
+    "day": "2026-01-05T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 6,
+    "ref": 3,
+    "day": "2026-01-06T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 7,
+    "ref": 1,
+    "day": "2026-01-07T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 8,
+    "ref": 2,
+    "day": "2026-01-08T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 9,
+    "ref": 3,
+    "day": "2026-01-09T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 10,
+    "ref": 1,
+    "day": "2026-01-10T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 11,
+    "ref": 2,
+    "day": "2026-01-11T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 12,
+    "ref": 3,
+    "day": "2026-01-12T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 13,
+    "ref": 1,
+    "day": "2026-01-13T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 14,
+    "ref": 2,
+    "day": "2026-01-14T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 15,
+    "ref": 3,
+    "day": "2026-01-15T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 16,
+    "ref": 1,
+    "day": "2026-01-16T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 17,
+    "ref": 2,
+    "day": "2026-01-17T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 18,
+    "ref": 3,
+    "day": "2026-01-18T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 19,
+    "ref": 1,
+    "day": "2026-01-19T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 20,
+    "ref": 2,
+    "day": "2026-01-20T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 21,
+    "ref": 3,
+    "day": "2026-01-21T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 22,
+    "ref": 1,
+    "day": "2026-01-22T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 23,
+    "ref": 2,
+    "day": "2026-01-23T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 24,
+    "ref": 3,
+    "day": "2026-01-24T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 25,
+    "ref": 1,
+    "day": "2026-01-25T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 26,
+    "ref": 2,
+    "day": "2026-01-26T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 27,
+    "ref": 3,
+    "day": "2026-01-27T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 28,
+    "ref": 1,
+    "day": "2026-01-28T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 29,
+    "ref": 2,
+    "day": "2026-01-29T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 30,
+    "ref": 3,
+    "day": "2026-01-30T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 31,
+    "ref": 1,
+    "day": "2026-01-31T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 32,
+    "ref": 2,
+    "day": "2026-01-01T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 33,
+    "ref": 3,
+    "day": "2026-01-02T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 34,
+    "ref": 1,
+    "day": "2026-01-03T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 35,
+    "ref": 2,
+    "day": "2026-01-04T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 36,
+    "ref": 3,
+    "day": "2026-01-05T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 37,
+    "ref": 1,
+    "day": "2026-01-06T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 38,
+    "ref": 2,
+    "day": "2026-01-07T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 39,
+    "ref": 3,
+    "day": "2026-01-08T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 40,
+    "ref": 1,
+    "day": "2026-01-09T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 41,
+    "ref": 2,
+    "day": "2026-01-10T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 42,
+    "ref": 3,
+    "day": "2026-01-11T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 43,
+    "ref": 1,
+    "day": "2026-01-12T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 44,
+    "ref": 2,
+    "day": "2026-01-13T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 45,
+    "ref": 3,
+    "day": "2026-01-14T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 46,
+    "ref": 1,
+    "day": "2026-01-15T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 47,
+    "ref": 2,
+    "day": "2026-01-16T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 48,
+    "ref": 3,
+    "day": "2026-01-17T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 49,
+    "ref": 1,
+    "day": "2026-01-18T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 50,
+    "ref": 2,
+    "day": "2026-01-19T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 51,
+    "ref": 3,
+    "day": "2026-01-20T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 52,
+    "ref": 1,
+    "day": "2026-01-21T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 53,
+    "ref": 2,
+    "day": "2026-01-22T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 54,
+    "ref": 3,
+    "day": "2026-01-23T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 55,
+    "ref": 1,
+    "day": "2026-01-24T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 56,
+    "ref": 2,
+    "day": "2026-01-25T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 57,
+    "ref": 3,
+    "day": "2026-01-26T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 58,
+    "ref": 1,
+    "day": "2026-01-27T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 59,
+    "ref": 2,
+    "day": "2026-01-28T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 60,
+    "ref": 3,
+    "day": "2026-01-29T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 61,
+    "ref": 1,
+    "day": "2026-01-30T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 62,
+    "ref": 2,
+    "day": "2026-01-31T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 63,
+    "ref": 3,
+    "day": "2026-01-01T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 64,
+    "ref": 1,
+    "day": "2026-01-02T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 65,
+    "ref": 2,
+    "day": "2026-01-03T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 66,
+    "ref": 3,
+    "day": "2026-01-04T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 67,
+    "ref": 1,
+    "day": "2026-01-05T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 68,
+    "ref": 2,
+    "day": "2026-01-06T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 69,
+    "ref": 3,
+    "day": "2026-01-07T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 70,
+    "ref": 1,
+    "day": "2026-01-08T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 71,
+    "ref": 2,
+    "day": "2026-01-09T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 72,
+    "ref": 3,
+    "day": "2026-01-10T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 73,
+    "ref": 1,
+    "day": "2026-01-11T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 74,
+    "ref": 2,
+    "day": "2026-01-12T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 75,
+    "ref": 3,
+    "day": "2026-01-13T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 76,
+    "ref": 1,
+    "day": "2026-01-14T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 77,
+    "ref": 2,
+    "day": "2026-01-15T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 78,
+    "ref": 3,
+    "day": "2026-01-16T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 79,
+    "ref": 1,
+    "day": "2026-01-17T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 80,
+    "ref": 2,
+    "day": "2026-01-18T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 81,
+    "ref": 3,
+    "day": "2026-01-19T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 82,
+    "ref": 1,
+    "day": "2026-01-20T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 83,
+    "ref": 2,
+    "day": "2026-01-21T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 84,
+    "ref": 3,
+    "day": "2026-01-22T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 85,
+    "ref": 1,
+    "day": "2026-01-23T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 86,
+    "ref": 2,
+    "day": "2026-01-24T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 87,
+    "ref": 3,
+    "day": "2026-01-25T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 88,
+    "ref": 1,
+    "day": "2026-01-26T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 89,
+    "ref": 2,
+    "day": "2026-01-27T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 90,
+    "ref": 3,
+    "day": "2026-01-28T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 91,
+    "ref": 1,
+    "day": "2026-01-29T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 92,
+    "ref": 2,
+    "day": "2026-01-30T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 93,
+    "ref": 3,
+    "day": "2026-01-31T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 94,
+    "ref": 1,
+    "day": "2026-01-01T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 95,
+    "ref": 2,
+    "day": "2026-01-02T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 96,
+    "ref": 3,
+    "day": "2026-01-03T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 97,
+    "ref": 1,
+    "day": "2026-01-04T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 98,
+    "ref": 2,
+    "day": "2026-01-05T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 99,
+    "ref": 3,
+    "day": "2026-01-06T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 100,
+    "ref": 1,
+    "day": "2026-01-07T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 101,
+    "ref": 2,
+    "day": "2026-01-08T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 102,
+    "ref": 3,
+    "day": "2026-01-09T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 103,
+    "ref": 1,
+    "day": "2026-01-10T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 104,
+    "ref": 2,
+    "day": "2026-01-11T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 105,
+    "ref": 3,
+    "day": "2026-01-12T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 106,
+    "ref": 1,
+    "day": "2026-01-13T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "returned"
+  },
+  {
+    "id": 107,
+    "ref": 2,
+    "day": "2026-01-14T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 108,
+    "ref": 3,
+    "day": "2026-01-15T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 3
+    },
+    "status": "paid"
+  },
+  {
+    "id": 109,
+    "ref": 1,
+    "day": "2026-01-16T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 110,
+    "ref": 2,
+    "day": "2026-01-17T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 111,
+    "ref": 3,
+    "day": "2026-01-18T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "returned"
+  },
+  {
+    "id": 112,
+    "ref": 1,
+    "day": "2026-01-19T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 113,
+    "ref": 2,
+    "day": "2026-01-20T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 114,
+    "ref": 3,
+    "day": "2026-01-21T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 1
+    },
+    "status": "paid"
+  },
+  {
+    "id": 115,
+    "ref": 1,
+    "day": "2026-01-22T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 116,
+    "ref": 2,
+    "day": "2026-01-23T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "returned"
+  },
+  {
+    "id": 117,
+    "ref": 3,
+    "day": "2026-01-24T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 118,
+    "ref": 1,
+    "day": "2026-01-25T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 119,
+    "ref": 2,
+    "day": "2026-01-26T00:00:00.000Z",
+    "item": {
+      "sku": "hoodie",
+      "price": 1600,
+      "qty": 2
+    },
+    "status": "paid"
+  },
+  {
+    "id": 120,
+    "ref": 3,
+    "day": "2026-01-27T00:00:00.000Z",
+    "item": {
+      "sku": "tee",
+      "price": 800,
+      "qty": 2
+    },
+    "status": "paid"
+  }
+]
