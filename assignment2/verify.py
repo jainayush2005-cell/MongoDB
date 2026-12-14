@@ -20,3 +20,13 @@ assert minutes == {"AM":5680, "PM":6590}
 assert sum(missed.values()) + sum(seen.values()) == len(rows)
 assert sum(minutes.values()) == 12270
 print("Verified 599 visits, 107 missed, 492 seen and 12,270 attended booking minutes.")
+
+site_minutes = Counter()
+for row in rows:
+    if row["status"] == "seen":
+        site_minutes[row["ref"],row["slot"]] += row["minutes"]
+for site, expected in [(1,(1780,2620)), (2,(2280,1490)), (3,(1620,2480))]:
+    am, pm = (site_minutes[site,slot] for slot in ("AM","PM"))
+    assert (am,pm) == expected
+    print("Site", site, "PM minus AM minutes", pm-am)
+assert sum(site_minutes.values()) == sum(minutes.values())

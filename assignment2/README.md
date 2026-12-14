@@ -41,20 +41,38 @@ Q3 selects January visits marked seen before grouping by slot. Summing minutes m
 | PM | 246 | 6,590 | 26.79 |
 | AM | 246 | 5,680 | 23.09 |
 
-Equal counts conceal 910 extra PM minutes over the month, or 15 hours 10 minutes. Review afternoon rosters first and collect actual consultation lengths, staffing and wait times before changing shifts. Planned minutes cannot establish overtime or a staffing shortage.
+Equal counts conceal 910 extra PM minutes over the month, or 15 hours 10 minutes. Minutes per attendee equal scheduled minutes divided by attended bookings. The two shifts have the same attendance, so differences in planned duration explain the gap. Planned minutes cannot establish overtime or a staffing shortage.
+
+### Does the same recommendation apply at each clinic?
+
+Q5 keeps the same January population as Q3. Within each clinic, two conditional sums allocate each attended booking to its AM or PM total. After joining the area name, the query subtracts AM minutes from PM minutes.
+
+| Clinic | AM minutes | PM minutes | PM minus AM |
+|---|---:|---:|---:|
+| Central | 1,620 | 2,480 | +860 |
+| East | 1,780 | 2,620 | +840 |
+| West | 2,280 | 1,490 | −790 |
+
+**Review afternoon coverage at Central and East, and morning coverage at West.** The differences add to 860 + 840 − 790 = 910 minutes, matching Q3. A uniform afternoon staffing change would overlook West. Compare these patterns with actual appointment lengths, available staff hours and waiting times over several months before reallocating staff. The simulated schedule cycles through durations and shifts, which can itself create patterns.
 
 ## Reconciliation
 
 Q4 groups all saved rows by outcome. The three sites account for 200 + 199 + 200 = 599 bookings and 49 + 34 + 24 = 107 misses. The shifts account for 246 + 246 = 492 attendees, matching 599 − 107. Their 12,270 minutes match Q4's seen total. The 2,700 missed minutes are excluded. Run `python3 verify.py` after preparation to reproduce the check directly from clean.json using Python's standard library.
 
+## Evidence by query
+
+Run [queries.js](queries.js) from top to bottom. [results.txt](results.txt) contains the outputs in that order.
+
+[Q1](../screenshots/A2-Q1.png) · [Q2](../screenshots/A2-Q2.png) · [Q3](../screenshots/A2-Q3.png) · [Q4](../screenshots/A2-Q4.png) · [Q5](../screenshots/A2-Q5.png)
+
 ## Run and audit
 
-Start a local MongoDB server and open a terminal in this assignment folder. Tested with MongoDB 7.0.14 and mongosh 2.5.0. Preparation replaces clinics, raw and visits in bdma_demo_2 and rewrites clean.json. Use a disposable local database.
+Start a local MongoDB server and open a terminal in this assignment folder. Tested with MongoDB 7.0.14 and mongosh 2.5.0. Preparation replaces clinics, raw and visits in bdma_demo_2 and rewrites raw.json and clean.json. Use a disposable local database.
 
     mongosh --quiet --file prepare.js > cleaning.txt
     mongosh --quiet --file queries.js > results.txt
 
-
+For an independent check, run `python3 verify.py` in the same folder. It uses the exported records and the Python standard library. Compare [raw rows](raw.json), [clean rows](clean.json) and [audit results](cleaning.txt). The database stores BSON dates. The JSON files are inspection copies with UTC date strings. The generator recreates all parent records and child rows without an external import.
 
 Preparation creates the parent records and raw collection, inserts generated documents and checks the three parent keys and labels. The raw collection stays unchanged. Each audit counts the first failed check per row. The following changes reconcile 603 raw rows to 599 saved rows.
 
@@ -66,6 +84,6 @@ Preparation creates the parent records and raw collection, inserts generated doc
 | Missing date | Reject ID 902 because January eligibility is unknown | 1 |
 | Missing parent | Reject ID 901 with reference 8 | 1 |
 
-All non-null dates passed the month check. The stored audit reports zero failures in every category. A unique index prevents repeated business IDs. The JSON export omits generated storage IDs and serialises dates as ISO strings. Run prepare.js to preserve BSON dates. Query numbers correspond to [screenshots](../screenshots/).
+All 31 January dates appear after cleaning. All non-null dates passed the month check. The repeated ID 11 is an exact business-record copy. Conflicting records with the same ID would need manual review before applying the same rule. The stored audit reports zero failures in every category. A unique index prevents repeated business IDs. The JSON export omits generated storage IDs and serialises dates as ISO strings. Run prepare.js to preserve BSON dates. Query numbers correspond to [screenshots](../screenshots/).
 
 AI disclosure — OpenAI Codex designed the simulated data, wrote and executed the scripts, checked the analysis and prepared the report and screenshots.

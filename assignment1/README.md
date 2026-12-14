@@ -28,14 +28,32 @@ All values are required. One customer can have many orders. Referencing the cust
 2. Q2 filters to paid three-unit orders, projects the ID, date and product, then sorts newest first with ID as a tie-breaker. Orders 90, 89 and 88 are the latest three. The maximum line value of ₹4,800 is valid for three hoodies.
 3. Q3 filters before joining customers. Unwinding gives one buyer per order. Grouping by city sums quantity times unit price. Delhi and Mumbai tie at ₹75,200 with 31 and 32 orders respectively. Pune contributes ₹74,400 from 32 orders. The counts total 95 and sales total ₹224,800. These are paid line values before costs, taxes and shipping. One synthetic customer per city cannot support regional demand estimates.
 
+### Why did two cities tie?
+
+Q4 groups paid orders by customer before the join. This works because each of the three customers maps to exactly one distinct city in this sample. Q3 groups by city after joining, so it would still return one row per city if several customers shared a city. Q4 would then need a second grouping by city.
+
+| City | Paid orders | Units | Paid sales | Sales per paid order |
+|---|---:|---:|---:|---:|
+| Delhi | 31 | 63 | ₹75,200 | ₹2,425.81 |
+| Mumbai | 32 | 62 | ₹75,200 | ₹2,350.00 |
+| Pune | 32 | 62 | ₹74,400 | ₹2,325.00 |
+
+Delhi sold one more unit in one fewer order than Mumbai. Dividing ₹75,200 by 31 instead of 32 explains its higher average. Across all three cities, 187 units generated ₹224,800. Dividing that total by 95 gives ₹2,366.32 per paid order. This weights each order equally.
+
+## Evidence by query
+
+Run [queries.js](queries.js) from top to bottom. [results.txt](results.txt) contains the outputs in that order.
+
+[Q1](../screenshots/A1-Q1.png) · [Q2](../screenshots/A1-Q2.png) · [Q3](../screenshots/A1-Q3.png) · [Q4](../screenshots/A1-Q4.png)
+
 ## Run and audit
 
-Start a local MongoDB server and open a terminal in this assignment folder. Tested with MongoDB 7.0.14 and mongosh 2.5.0. Preparation replaces customers, raw and orders in bdma_demo_1 and rewrites clean.json. Use a disposable local database.
+Start a local MongoDB server and open a terminal in this assignment folder. Tested with MongoDB 7.0.14 and mongosh 2.5.0. Preparation replaces customers, raw and orders in bdma_demo_1 and rewrites raw.json and clean.json. Use a disposable local database.
 
     mongosh --quiet --file prepare.js > cleaning.txt
     mongosh --quiet --file queries.js > results.txt
 
-
+For an independent check, run `python3 verify.py` in the same folder. It uses the exported records and the Python standard library. Compare [raw rows](raw.json), [clean rows](clean.json) and [audit results](cleaning.txt). The database stores BSON dates. The JSON files are inspection copies with UTC date strings. The generator recreates all parent records and child rows without an external import.
 
 Preparation creates the parent records and raw collection, inserts generated documents and checks the three parent keys and labels. The raw collection stays unchanged. Each audit counts the first failed check per row. The following changes reconcile 123 raw rows to 119 saved rows.
 
@@ -47,6 +65,6 @@ Preparation creates the parent records and raw collection, inserts generated doc
 | Missing date | Reject ID 902 because January eligibility is unknown | 1 |
 | Missing parent | Reject ID 901 with reference 8 | 1 |
 
-All non-null dates passed the month check. The stored audit reports zero failures in every category. A unique index prevents repeated business IDs. The JSON export omits generated storage IDs and serialises dates as ISO strings. Run prepare.js to preserve BSON dates. Query numbers correspond to [screenshots](../screenshots/).
+All 31 January dates appear after cleaning. All non-null dates passed the month check. The repeated ID 11 is an exact business-record copy. Conflicting records with the same ID would need manual review before applying the same rule. The stored audit reports zero failures in every category. A unique index prevents repeated business IDs. The JSON export omits generated storage IDs and serialises dates as ISO strings. Run prepare.js to preserve BSON dates. Query numbers correspond to [screenshots](../screenshots/).
 
 AI disclosure — OpenAI Codex designed the simulated data, wrote and executed the scripts, checked the analysis and prepared the report and screenshots.

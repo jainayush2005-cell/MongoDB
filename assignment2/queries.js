@@ -27,3 +27,15 @@ printjson(db.visits.aggregate([
   {$group:{_id:"$status",records:{$sum:1},minutes:{$sum:"$minutes"}}},
   {$sort:{_id:1}}
 ]).toArray())
+// Q5 | Does the afternoon workload pattern hold at every site?
+printjson(db.visits.aggregate([
+  {$match:{status:"seen",
+    day:{$gte:ISODate("2026-01-01"),$lt:ISODate("2026-02-01")}}},
+  {$group:{_id:"$ref",
+    am:{$sum:{$cond:[{$eq:["$slot","AM"]},"$minutes",0]}},
+    pm:{$sum:{$cond:[{$eq:["$slot","PM"]},"$minutes",0]}}}},
+  {$lookup:{from:"clinics",localField:"_id",foreignField:"_id",as:"site"}},
+  {$unwind:"$site"},
+  {$project:{_id:0,area:"$site.area",am:1,pm:1,gap:{$subtract:["$pm","$am"]}}},
+  {$sort:{gap:-1,area:1}}
+]).toArray())

@@ -43,3 +43,23 @@
     minutes: 12270
   }
 ]
+[
+  {
+    am: 1620,
+    pm: 2480,
+    area: 'Central',
+    gap: 860
+  },
+  {
+    am: 1780,
+    pm: 2620,
+    area: 'East',
+    gap: 840
+  },
+  {
+    am: 2280,
+    pm: 1490,
+    area: 'West',
+    gap: -790
+  }
+]

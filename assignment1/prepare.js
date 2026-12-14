@@ -40,9 +40,11 @@ function audit(rows, label) {
   return valid
 }
 const input=db.raw.find().sort({_id:1}).toArray()
-audit(input,"Raw")
+const fs = require("fs")
+fs.writeFileSync("raw.json", JSON.stringify(input.map(({_id,...r}) => r), null, 2))
+require("assert").strictEqual(audit(input,"Raw").length, input.length-6)
 for(const row of input){
-  row.status=row.status.trim().toLowerCase()
+  if(typeof row.status==="string") row.status=row.status.trim().toLowerCase()
   if(row.ref==="2") row.ref=2
 }
 const clean=audit(input,"Normalised")
@@ -51,6 +53,10 @@ db.orders.insertMany(clean)
 const saved=db.orders.find().toArray()
 require("assert").strictEqual(saved.length,119)
 require("assert").strictEqual(audit(saved,"Stored").length,saved.length)
-print("Sample parent",JSON.stringify(parents[0]))
-print("Sample child",JSON.stringify(saved.find(x=>x.ref===parents[0]._id)))
-require("fs").writeFileSync("clean.json",JSON.stringify(saved.map(({_id,...r})=>r).sort((a,b)=>a.id-b.id),null,2))
+print("Checked parents", JSON.stringify(parents.sort((a,b)=>a._id-b._id)))
+const bounds = saved.map(r=>r.day.getTime())
+print("UTC coverage", new Date(Math.min(...bounds)).toISOString(), new Date(Math.max(...bounds)).toISOString())
+print("Distinct days", new Set(bounds).size)
+const {_id:storageId, ...example} = saved.sort((a,b)=>a.id-b.id)[0]
+print("Sample child",JSON.stringify(example))
+fs.writeFileSync("clean.json",JSON.stringify(saved.map(({_id,...r})=>r).sort((a,b)=>a.id-b.id),null,2))

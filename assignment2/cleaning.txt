@@ -1,5 +1,7 @@
 Raw {"rows":603,"duplicate":1,"missing":1,"date":0,"type":1,"category":1,"range":1,"orphan":1}
 Normalised {"rows":603,"duplicate":1,"missing":1,"date":0,"type":0,"category":0,"range":1,"orphan":1}
 Stored {"rows":599,"duplicate":0,"missing":0,"date":0,"type":0,"category":0,"range":0,"orphan":0}
-Sample parent {"_id":1,"area":"East"}
-Sample child {"_id":"6b1f8eee8c2823fffad861e0","id":1,"ref":1,"day":"2026-01-01T00:00:00.000Z","slot":"AM","minutes":10,"status":"missed"}
+Checked parents [{"_id":1,"area":"East"},{"_id":2,"area":"West"},{"_id":3,"area":"Central"}]
+UTC coverage 2026-01-01T00:00:00.000Z 2026-01-31T00:00:00.000Z
+Distinct days 31
+Sample child {"id":1,"ref":1,"day":"2026-01-01T00:00:00.000Z","slot":"AM","minutes":10,"status":"missed"}

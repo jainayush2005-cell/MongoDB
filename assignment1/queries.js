@@ -15,3 +15,14 @@ printjson(db.orders.aggregate([
     INR:{$sum:{$multiply:["$item.price","$item.qty"]}}}},
   {$sort:{INR:-1,_id:1}}
 ]).toArray())
+// Q4 | How do units and average paid order value compare?
+printjson(db.orders.aggregate([
+  {$match:{status:"paid"}},
+  {$group:{_id:"$ref", units:{$sum:"$item.qty"},
+    orders:{$sum:1}, sales:{$sum:{$multiply:["$item.qty","$item.price"]}}}},
+  {$lookup:{from:"customers",localField:"_id",foreignField:"_id",as:"buyer"}},
+  {$unwind:"$buyer"},
+  {$project:{_id:0,city:"$buyer.city",units:1,orders:1,sales:1,
+    avgINR:{$round:[{$divide:["$sales","$orders"]},2]}}},
+  {$sort:{avgINR:-1,city:1}}
+]).toArray())
